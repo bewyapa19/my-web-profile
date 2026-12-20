@@ -70,3 +70,27 @@ li {
   color: #333333;
   font-size: 14px;
 }
+/* หัวข้อย่อย */
+h2 {
+  margin: 24px 0 4px;
+  color: #ff9f5a;
+  font-size: 18px;
+  text-align: left;
+}
+
+/* ทักษะ */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.skill {
+  padding: 6px 14px;
+  background-color: #ff9f5a;
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: bold;
+}
